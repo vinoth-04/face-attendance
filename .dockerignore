@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+
+# Git
+.git/
+.gitignore
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+wheels/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# uv / project management (root-level only)
+uv.lock
+pyproject.toml
+main.py
+.python-version
+README.md
+
+# Agents config
+.agents/
